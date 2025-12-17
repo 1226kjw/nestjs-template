@@ -1,0 +1,17 @@
+libs
+node_modules
+dist
+coverage
+.vscode
+types
+
+vite.config.js
+vite.config.ts
+
+contract/.openzeppelin
+contract/artifacts
+contract/cache
+contract/typechain-types
+
+backend/**/*.spec.ts
+backend/src/types
